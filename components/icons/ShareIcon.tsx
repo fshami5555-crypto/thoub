@@ -1,0 +1,7 @@
+import React from 'react';
+
+export const ShareIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" {...props}>
+    <path strokeLinecap="round" strokeLinejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.195.025.39.05.588.082a2.25 2.25 0 012.186 0c.198-.033.393-.057.588-.082m-2.186 0l-2.186-2.186m2.186 2.186l2.186 2.186m0 2.186a2.25 2.25 0 100-2.186m0 2.186c-.195-.025-.39-.05-.588-.082a2.25 2.25 0 01-2.186 0c-.198.033-.393.057-.588.082m2.186 0l2.186-2.186m-2.186 2.186l-2.186 2.186" />
+  </svg>
+);
